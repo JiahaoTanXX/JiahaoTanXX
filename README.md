@@ -12,7 +12,7 @@ MSc student in Data Science at **City University of Hong Kong**
 
 ---
 
-I’m looking for **roles in LLM and agent evaluation**. Most of my open-source work goes into **ModelScope’s EvalScope**. As of November 27, 2026, the project has merged **39 of my pull requests**. [Merged pull requests](https://github.com/modelscope/evalscope/pulls?q=is%3Apr+is%3Amerged+author%3AJiahaoTanXX)
+Most of my open-source work goes into **ModelScope’s EvalScope**. As of November 27, 2026, the project has merged **39 of my pull requests**. [Merged pull requests](https://github.com/modelscope/evalscope/pulls?q=is%3Apr+is%3Amerged+author%3AJiahaoTanXX)
 
 ## Selected projects
 
@@ -63,5 +63,5 @@ After a tool call, the server usually rebuilds the next prompt from the conversa
 
 ---
 
-If you’re hiring for model evaluation or want to compare notes on open-source benchmarks or multi-turn agent experiments, email me at either address.  
-**[t.jiahao@outlook.com](mailto:t.jiahao@outlook.com)** · [tanjiahaoxx@163.com](mailto:tanjiahaoxx@163.com)
+If you want to compare notes on open-source benchmarks or multi-turn agent experiments, email me at either address.  
+**[t.jiahao@outlook.com](mailto:t.jiahao@outlook.com)** 
