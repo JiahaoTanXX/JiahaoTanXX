@@ -63,5 +63,5 @@ After a tool call, the server usually rebuilds the next prompt from the conversa
 
 ---
 
-If you want to compare notes on open-source benchmarks or multi-turn agent experiments, email me at either address.  
+If you want to compare notes on open-source benchmarks or multi-turn agent experiments, feel free to email me at this address.  
 **[t.jiahao@outlook.com](mailto:t.jiahao@outlook.com)** 
